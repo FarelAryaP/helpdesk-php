@@ -59,6 +59,9 @@ $ambil_data = mysqli_query($conn, "SELECT * FROM pengaduan ORDER BY id DESC");
             <td><?php echo $no++; ?></td>
             <td><?php echo $row['nama']; ?></td>
             <td><?php echo $row['laporan']; ?></td>
+            <td>
+                <a href="hapus.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Yakin ingin menghapus laporan?')">Hapus</a>
+            </td>
         </tr>
         <?php } ?>
     </table>
