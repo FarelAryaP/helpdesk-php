@@ -62,6 +62,9 @@ $ambil_data = mysqli_query($conn, "SELECT * FROM pengaduan ORDER BY id DESC");
             <td>
                 <a href="hapus.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Yakin ingin menghapus laporan?')">Hapus</a>
             </td>
+            <td>
+                <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a>
+            </td>
         </tr>
         <?php } ?>
     </table>
